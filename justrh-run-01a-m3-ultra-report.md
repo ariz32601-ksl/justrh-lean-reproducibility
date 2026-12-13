@@ -17,3 +17,7 @@ The next boot was at 23:03:20 UTC. The macOS diagnostic report recorded an unexp
 Aggregate Lean CPU in the final eight samples ranged from 186.0% to 482.7%; the last sample was **200.1%**, about two core equivalents on this 32-logical-CPU host. The samples show neither sustained memory exhaustion nor all-core CPU use by Lean. They do not measure thread count or contention and do not cover the final gap before boot.
 
 [Lean issue #13767](https://github.com/leanprover/lean4/issues/13767) reports the same watchdog message on another M3 Ultra with a different project and toolchain. The matching message does not establish a shared trigger. This run does not establish a clean reproduction, an audit outcome, or a hardware performance comparison.
+
+## AI disclosure
+
+AI disclosure. AI assistants helped plan the run, develop the checklist and telemetry scripts, interpret and cross-check the logs, and draft and revise this report. I ran the pinned verifier on my own hardware, reviewed the saved logs and macOS diagnostics, and decided what to report. The build did not reach the Paper 1 audit. This run did not independently assess the proofs or their correspondence to the Lean statements.
